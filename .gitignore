@@ -1,0 +1,11 @@
+# Hardware-specific stuff that might have sensitive info
+hardware-configuration.nix
+
+# Result symlinks
+result
+result-*
+
+# Secrets (kalo ada)
+secrets/
+*.secret
+*.key
